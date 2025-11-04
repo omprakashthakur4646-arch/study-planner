@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive Study Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Interactive Study Planner</h1>
+  <div class="planner">
+    <form id="task-form">
+      <input type="text" id="task-input" placeholder="Enter your task..." required />
+      <input type="date" id="due-date" required />
+      <button type="submit">Add Task</button>
+    </form>
+    <ul class="task-list" id="task-list"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
